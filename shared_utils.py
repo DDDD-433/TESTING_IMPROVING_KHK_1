@@ -62,6 +62,7 @@ class Config:
     TRANSLATION_TEMPERATURE = 0.3
     SUPPORTED_LANGUAGES = ["en", "ar"]
     LANGUAGE_DETECTION_CONFIDENCE_THRESHOLD = 0.7
+    ORACLE_DEFAULT_GROUP = "public"
  
 # Secure RAG JSONL logger helper
 def _sr_log(entry: Dict[str, Any]) -> None:
